@@ -1,34 +1,42 @@
-![Odd Studios — Artificial intelligence, software development and QA engineering](assets/odd-studios-en.png)
+![Odd Studios — Custom software. Even for the hardware you already own.](assets/odd-studios-en.png)
 
-[Italiano](README.md) · [Contact](mailto:8odd.studios8@gmail.com)
+[Italiano](README.md) · [Get in touch](mailto:8odd.studios8@gmail.com)
 
-I started **Odd Studios** because I like solving problems. I’m Danilo, and my favourite part of the work is the point where I have an idea but don’t yet know whether it will work.
+**Ever used a program that does a hundred things except the one you need?**
 
-I build software, experiment with **artificial intelligence** and bring **QA engineering** into the earliest prototypes. One question guides much of my work.
+Maybe it’s only available on the most expensive plan, along with dozens of tools you’ll never use. Or you’re told to replace a machine that still works perfectly well just because it can’t talk to newer devices.
 
-**How would I know if I were wrong?**
+**What if we could build just the missing piece?**
 
-## Questions I work on
+I’m Danilo, the founder of **Odd Studios**. I develop custom software and combine it with AI, sensors and purpose-built hardware when they help. We start with what you want to achieve and what you already have. Then we work out what to reuse, what to add and what it would cost.
 
-### How much can we trust an AI answer?
+## What we could build together
 
-Two models can agree because they made the same mistake. I explore when to give them different jobs, when a conventional algorithm is enough and how to verify the result independently.
+**“I want to know when a machine stops, even when I’m off site.”**
 
-### Do two devices receiving the same signal actually play in sync?
+A sensor connected to a small device could let a twenty-year-old machine send an alert to your phone.
 
-Knowing when a packet arrives tells you very little about when sound comes out of a speaker. That gap is what interests me about audio, networks and real-time systems.
+**“My cameras record everything. I just want to know if the gate stays open.”**
 
-### What changes when the conditions change?
+We could test whether computer vision can detect an open gate using your existing cameras. You decide how long it should stay open before you get an alert.
 
-A computer vision system can perform well on its test images. Then the lighting, angle or subject changes. I look for cases that break the solution and turn them into tests that can run again after each change.
+**“I want the lights to follow the music, even when the band improvises.”**
 
-## Working together
+We could analyse the live sound and use it to control the stage lighting as the band plays.
 
-I work remotely with people who want to explore an idea, build a prototype or find out why a piece of software behaves differently than expected.
+## A Bluetooth project I’ve built
 
-**[Tell me about the problem](mailto:8odd.studios8@gmail.com)** · 8odd.studios8@gmail.com
+I developed a Windows app that collects readings from several Bluetooth thermometers on a PC, without an account or an online service.
 
-Start with what you want to achieve, what you’ve tried and where you got stuck.
+One of the most useful tests was starting the app with a thermometer out of range. The app keeps reading the others. When the signal returns, it automatically retrieves the readings stored on the thermometer.
+
+## What would you like a program or device to do?
+
+Even if your idea is completely different, **tell me about it**. Start with “I wish I could…”
+
+You don’t need to know which technology to use. We can prototype the hardest part first and put it to the test before you invest in the full project.
+
+**[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Available for remote collaboration
 
 ---
 

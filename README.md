@@ -1,34 +1,42 @@
-![Odd Studios — Intelligenza artificiale, sviluppo software e QA engineering](assets/odd-studios-it.png)
+![Odd Studios — Software su misura. Anche per l’hardware che hai già.](assets/odd-studios-it.png)
 
-[English](README.en.md) · [Contatti](mailto:8odd.studios8@gmail.com)
+[English](README.en.md) · [Scrivimi](mailto:8odd.studios8@gmail.com)
 
-Ho creato **Odd Studios** perché mi piace risolvere problemi. Mi chiamo Danilo e la parte del lavoro che mi appassiona di più è quella in cui ho un’idea, ma ancora non so se funzionerà.
+**Hai presente quel programma che fa cento cose, tranne quella che serve a te?**
 
-Sviluppo software, sperimento con l’**intelligenza artificiale** e uso il **QA engineering** fin dalle prime prove. Quando un prototipo comincia a funzionare, mi chiedo subito come metterlo in difficoltà.
+Magari la trovi solo nella versione più costosa, insieme a decine di strumenti che non userai mai. Oppure ti propongono di cambiare una macchina perfettamente funzionante solo perché non comunica con i dispositivi più recenti.
 
-**Quale prova mi farebbe cambiare idea?**
+**E se bastasse costruire quello che manca?**
 
-## Le domande su cui lavoro
+Sono Danilo, il fondatore di **Odd Studios**. Sviluppo software su misura e, quando serve, lo integro con l’intelligenza artificiale o con hardware dedicato. Partiamo da ciò che hai già e da quello che vuoi ottenere. Insieme valutiamo cosa riutilizzare, cosa aggiungere e quanto costerebbe farlo.
 
-### Quanto ci si può fidare di una risposta dell’IA?
+## Cosa potremmo realizzare insieme
 
-Se due modelli arrivano alla stessa conclusione, potrebbero aver commesso lo stesso errore. Mi interessa capire quando conviene affidare loro compiti diversi, quando basta un algoritmo e come verificare il risultato in modo indipendente.
+**«Vorrei sapere quando si ferma una macchina, anche se sono fuori sede.»**
 
-### Due dispositivi che ricevono lo stesso segnale suonano davvero insieme?
+Su un macchinario di vent’anni fa potrebbe bastare un sensore collegato a un piccolo dispositivo che ti manda un avviso sul telefono.
 
-Una cosa è sapere quando un pacchetto arriva a destinazione. Un’altra è misurare quando il suono esce dagli altoparlanti. È la differenza che mi interessa quando lavoro con audio, reti e sistemi in tempo reale.
+**«Le telecamere registrano tutto. A me interessa sapere se il cancello resta aperto.»**
 
-### Cosa succede quando cambiano le condizioni?
+Possiamo verificare se un software di visione artificiale riesce a riconoscere il cancello aperto dalle immagini delle tue telecamere. Tu decidi dopo quanti minuti ricevere l’avviso.
 
-Un sistema di visione può funzionare bene nelle immagini di prova. Poi cambiano la luce, l’inquadratura o il soggetto. Cerco i casi in cui la soluzione si rompe e li trasformo in prove da ripetere a ogni modifica.
+**«Vorrei che le luci seguissero la musica, anche quando il gruppo improvvisa.»**
 
-## Lavorare insieme
+Possiamo analizzare il suono in tempo reale e usarlo per pilotare le luci durante l’esibizione.
 
-Puoi coinvolgermi per esplorare un’idea, sviluppare un prototipo o capire perché un software si comporta diversamente da come ti aspetti. Lavoro da remoto.
+## Un progetto realizzato con sensori Bluetooth
 
-**[Raccontami il problema](mailto:8odd.studios8@gmail.com)** · 8odd.studios8@gmail.com
+Ho sviluppato un’applicazione per Windows che raccoglie sul PC le misure di più termometri Bluetooth, senza bisogno di un account o di un servizio online.
 
-Mi basta sapere cosa vuoi ottenere, cosa hai già provato e dove ti sei fermato.
+Una delle prove più utili è stata avviare il programma con un termometro fuori portata. L’applicazione continua a leggere gli altri e, appena il segnale ritorna, recupera automaticamente le misure rimaste nella memoria del termometro.
+
+## Cosa vorresti far fare a un programma o a un dispositivo?
+
+Anche se la tua idea è lontana da questi esempi, **raccontamela**. Puoi cominciare con «Mi piacerebbe poter…».
+
+Non serve conoscere la tecnologia da usare. Possiamo partire dalla parte più difficile, costruire un prototipo e metterlo alla prova prima di investire nel progetto completo.
+
+**[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Disponibile per collaborazioni da remoto
 
 ---
 
