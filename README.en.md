@@ -1,37 +1,43 @@
-![Odd Studios — Custom software, data, automation and applied AI](assets/odd-studios-en.png)
+![Odd Studios — Artificial intelligence, software development and QA engineering](assets/odd-studios-en.png)
 
-[Italiano](README.md) · [Discuss a project](mailto:8odd.studios8@gmail.com)
+[Italiano](README.md) · [Contact](mailto:8odd.studios8@gmail.com)
 
-I'm **Danilo**, the developer behind **Odd Studios**. I work remotely with businesses and software teams on workflows where a data error can turn into a customer problem.
+I started **Odd Studios** because I like solving problems. I’m Danilo, and my favourite part of the work is the point where I have an idea but don’t yet know whether it will work.
 
-## Where I can help
+I build software, experiment with **artificial intelligence** and bring **QA engineering** into the earliest prototypes. One question guides much of my work.
 
-**Your inventory system says you have 40 units. How many can you actually promise by Friday?**
+**How would I know if I were wrong?**
 
-Answering that might mean checking stock against confirmed orders, reading the supplier’s latest email and verifying delivery dates. Sometimes the detail that changes the decision is in a footnote.
+## Questions I work on
 
-That’s the kind of problem I build custom software for.
+### How much can we trust an AI answer?
 
-- **Data and documents** · Bring sources together, flag conflicting records and trace values back to their origin.
-- **Decision support** · Compare alternatives against costs, deadlines and operational constraints.
-- **Applied AI** · Interpret text and documents, flag uncertainty and leave decisions with the people who know the work.
+Two models can agree because they made the same mistake. I explore when to give them different jobs, when a conventional algorithm is enough and how to verify the result independently.
 
-Before development, we agree on a test. We take a case you’ve already handled and measure whether the tool saves time or catches a mistake that would otherwise slip through.
+### Do two devices receiving the same signal actually play in sync?
 
-## Tell me about your workflow
+Knowing when a packet arrives tells you very little about when sound comes out of a speaker. That gap is what interests me about audio, networks and real-time systems.
 
-Email **[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** with what you receive, what you need at the end and which step takes the most time. A made-up example is enough. Please keep confidential business data out of your first message.
+### What changes when the conditions change?
+
+A computer vision system can perform well on its test images. Then the lighting, angle or subject changes. I look for cases that break the solution and turn them into tests that can run again after each change.
+
+## Working together
+
+I work remotely with people who want to explore an idea, build a prototype or find out why a piece of software behaves differently than expected.
+
+**[Tell me about the problem](mailto:8odd.studios8@gmail.com)** · 8odd.studios8@gmail.com
+
+Start with what you want to achieve, what you’ve tried and where you got stuck.
 
 ---
 
-### Open-source utilities
+<details>
+<summary>Archive of small open-source utilities</summary>
 
-A selection of small tools with public source code and tests.
+- [DataScraper](https://github.com/danyblitz-bit/data-scraper) · Extracting and exporting data with Rust.
+- [PDF MetaClean](https://github.com/danyblitz-bit/pdf-metaclean) and [Photo MetaClean](https://github.com/danyblitz-bit/photo-metaclean) · Document and image metadata tools.
+- [SiteAuditor](https://github.com/danyblitz-bit/site-auditor) · Web page checks.
+- [Issue Gate](https://github.com/danyblitz-bit/issue-gate) · GitHub forms for reproducible bug reports.
 
-| Tool | Purpose | Checks |
-| --- | --- | --- |
-| [DataScraper](https://github.com/danyblitz-bit/data-scraper) | Collect structured data from permitted web pages and export CSV or JSON on Windows. | [Rust](https://github.com/danyblitz-bit/data-scraper/actions/workflows/tests.yml) |
-| [PDF MetaClean](https://github.com/danyblitz-bit/pdf-metaclean) | Inspect and remove document information and catalog XMP from PDFs. | [Python](https://github.com/danyblitz-bit/pdf-metaclean/actions/workflows/tests.yml) |
-| [Photo MetaClean](https://github.com/danyblitz-bit/photo-metaclean) | Remove selected metadata from JPEG and PNG files without re-encoding pixels. | [Python](https://github.com/danyblitz-bit/photo-metaclean/actions/workflows/tests.yml) |
-| [SiteAuditor](https://github.com/danyblitz-bit/site-auditor) | Check a web page and its internal links, then export a report. | [Python](https://github.com/danyblitz-bit/site-auditor/actions/workflows/tests.yml) |
-| [Issue Gate](https://github.com/danyblitz-bit/issue-gate) | Generate GitHub issue forms that ask for reproducible bug reports. | [Python](https://github.com/danyblitz-bit/issue-gate/actions/workflows/self-check.yml) |
+</details>
