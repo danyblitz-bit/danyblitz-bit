@@ -24,11 +24,13 @@ Possiamo verificare se un software di visione artificiale riesce a riconoscere i
 
 Possiamo analizzare il suono in tempo reale e usarlo per pilotare le luci durante l’esibizione.
 
-## Un progetto realizzato con sensori Bluetooth
+## Cambiare piattaforma senza sostituire l’attrezzatura
 
-Ho sviluppato un’applicazione per Windows che raccoglie sul PC le misure di più termometri Bluetooth, senza bisogno di un account o di un servizio online.
+Quando non ho più potuto usare lo smartphone, avevo tre sensori di temperatura e umidità perfettamente funzionanti e un PC Windows. **Il produttore non offriva una versione dell’app per Windows.**
 
-Una delle prove più utili è stata avviare il programma con un termometro fuori portata. L’applicazione continua a leggere gli altri e, appena il segnale ritorna, recupera automaticamente le misure rimaste nella memoria del termometro.
+Con il *reverse engineering* ho ricostruito il modo in cui l’app comunicava con i sensori via Bluetooth. Ho quindi sviluppato un’applicazione indipendente per Windows. Ora leggo le misure in tempo reale, imposto gli avvisi e consulto grafici e storico direttamente dal PC, come facevo dal telefono.
+
+La prova più importante è stata recuperare anche i dati già registrati. **Ho trasferito su Windows 61.081 rilevazioni** direttamente dalla memoria dei tre sensori. Ho verificato che i valori esportati corrispondessero a quelli ricevuti e che una seconda importazione non creasse duplicati.
 
 ## Cosa vorresti far fare a un programma o a un dispositivo?
 

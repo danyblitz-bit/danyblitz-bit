@@ -24,11 +24,13 @@ We could test whether computer vision can detect an open gate using your existin
 
 We could analyse the live sound and use it to control the stage lighting as the band plays.
 
-## A Bluetooth project I’ve built
+## Switching platforms without replacing the equipment
 
-I developed a Windows app that collects readings from several Bluetooth thermometers on a PC, without an account or an online service.
+When I lost access to my smartphone, I had three working temperature and humidity sensors and a Windows PC. **The manufacturer didn’t offer a Windows app.**
 
-One of the most useful tests was starting the app with a thermometer out of range. The app keeps reading the others. When the signal returns, it automatically retrieves the readings stored on the thermometer.
+I reverse-engineered how the original app communicated with the sensors over Bluetooth. I then built an independent Windows application so I could do on my PC what I’d been doing on my phone, from monitoring live readings and managing alerts to viewing charts and historical data.
+
+The key test was whether I could also retrieve the data already stored on the devices. **I transferred 61,081 readings to Windows** directly from the three sensors’ memory. I checked that the exported values matched what the sensors sent and that importing the same data again created no duplicates.
 
 ## What would you like a program or device to do?
 
