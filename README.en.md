@@ -2,13 +2,13 @@
 
 [Italiano](README.md) · [Get in touch](mailto:8odd.studios8@gmail.com)
 
-**Ever used a program that does a hundred things except the one you need?**
+We believe that many things that seem impossible, too expensive or available only to large companies can be achieved by combining **custom software, artificial intelligence and purpose-built hardware**.
 
-Maybe it’s only available on the most expensive plan, along with dozens of tools you’ll never use. Or you’re told to replace a machine that still works perfectly well just because it can’t talk to newer devices.
+Sometimes the solution already exists, but it costs too much. Sometimes only part of it exists. Other times we have to invent it.
 
-**What if we could build just the missing piece?**
+Our strength lies in figuring out how to get there, experimenting, building and putting the result to the test.
 
-I’m Danilo, the founder of **Odd Studios**. I develop custom software and combine it with AI, sensors and purpose-built hardware when they help. We start with what you want to achieve and what you already have. Then we work out what to reuse, what to add and what it would cost.
+**And we can start with what you already have.**
 
 ## What we could build together
 
@@ -37,6 +37,8 @@ The key test was whether I could also retrieve the data already stored on the de
 Even if your idea is completely different, **tell me about it**. Start with “I wish I could…”
 
 You don’t need to know which technology to use. We can prototype the hardest part first and put it to the test before you invest in the full project.
+
+**Danilo** · Founder of Odd Studios
 
 **[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Available for remote collaboration
 

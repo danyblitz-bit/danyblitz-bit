@@ -2,13 +2,13 @@
 
 [English](README.en.md) · [Scrivimi](mailto:8odd.studios8@gmail.com)
 
-**Hai presente quel programma che fa cento cose, tranne quella che serve a te?**
+Crediamo che molte delle cose che oggi sembrano impossibili, troppo costose o riservate alle grandi aziende possano essere realizzate combinando **software su misura, intelligenza artificiale e hardware dedicato**.
 
-Magari la trovi solo nella versione più costosa, insieme a decine di strumenti che non userai mai. Oppure ti propongono di cambiare una macchina perfettamente funzionante solo perché non comunica con i dispositivi più recenti.
+A volte la soluzione esiste già, ma costa troppo. A volte esiste solo in parte. Altre volte dobbiamo inventarla.
 
-**E se bastasse costruire quello che manca?**
+La nostra capacità sta nel capire come arrivarci, sperimentare, costruire e verificare.
 
-Sono Danilo, il fondatore di **Odd Studios**. Sviluppo software su misura e, quando serve, lo integro con l’intelligenza artificiale o con hardware dedicato. Partiamo da ciò che hai già e da quello che vuoi ottenere. Insieme valutiamo cosa riutilizzare, cosa aggiungere e quanto costerebbe farlo.
+**Anche partendo da quello che hai già.**
 
 ## Cosa potremmo realizzare insieme
 
@@ -37,6 +37,8 @@ La prova più importante è stata recuperare anche i dati già registrati. **Ho 
 Anche se la tua idea è lontana da questi esempi, **raccontamela**. Puoi cominciare con «Mi piacerebbe poter…».
 
 Non serve conoscere la tecnologia da usare. Possiamo partire dalla parte più difficile, costruire un prototipo e metterlo alla prova prima di investire nel progetto completo.
+
+**Danilo** · Fondatore di Odd Studios
 
 **[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Disponibile per collaborazioni da remoto
 
