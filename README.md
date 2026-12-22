@@ -8,55 +8,36 @@ Crediamo che molte delle cose che oggi sembrano impossibili, troppo costose o ri
 
 A volte la soluzione esiste già, ma costa troppo. A volte esiste solo in parte. Altre volte dobbiamo inventarla.
 
-**Partiamo da quello che hai già.** Ci mostri come lavori e cosa vorresti ottenere. Individuiamo il dubbio tecnico più importante e costruiamo un prototipo per metterlo alla prova prima di investire nel progetto completo.
+Partiamo da ciò che vuoi ottenere e dagli strumenti che usi già. Individuiamo il passaggio più difficile e lo mettiamo alla prova con un prototipo, prima di proporti il progetto completo.
 
-### Tre idee da mettere alla prova
+## [Termometri BLE](https://github.com/danyblitz-bit/termometri-ble) · Dal telefono al PC
 
-**«Vorrei sapere quando si ferma una macchina, anche se sono fuori sede.»**<br>
-Su un macchinario di vent’anni fa potremmo leggere un segnale già disponibile o aggiungere un sensore. La prima prova è distinguere un fermo imprevisto da una normale pausa di lavorazione.
+Tre termometri Bluetooth funzionavano perfettamente. Il telefono su cui girava l’app del produttore era inutilizzabile e per Windows mancava un’app equivalente. **Come continuare a usare gli stessi strumenti dal PC, senza perdere lo storico?**
 
-**«Le telecamere registrano tutto. A me interessa sapere se il cancello resta aperto.»**<br>
-Possiamo provare un sistema di visione artificiale sulle immagini delle telecamere esistenti. Tu decidi dopo quanti minuti ricevere l’avviso. Insieme verifichiamo come si comporta al buio e quando un veicolo copre il cancello.
+Abbiamo ricostruito il protocollo di comunicazione dei sensori tramite reverse engineering e sviluppato da zero un’applicazione indipendente per Windows. Dal PC si possono leggere temperatura e umidità, impostare gli avvisi e consultare i grafici anche senza telefono.
 
-**«Vorrei che le luci seguissero la musica, anche quando il gruppo improvvisa.»**<br>
-Potremmo analizzare il suono dal vivo e inviare comandi alla centralina delle luci. Durante le prove misuriamo il ritardo e osserviamo come rispondono le luci quando la band cambia tempo.
+[![Termometri BLE su Windows. Tre sensori collegati e grafici di temperatura e umidità nelle ultime 24 ore.](assets/termometri-ble.png)](https://github.com/danyblitz-bit/termometri-ble)
 
-### Un caso reale · Cambiare piattaforma, tenere gli strumenti
+*Schermata dell’applicazione con dati dimostrativi.*
 
-Tre sensori Bluetooth funzionavano perfettamente. Non potevo usare il telefono e il produttore non offriva un’app per Windows. Mi servivano le stesse funzioni sul PC.
+### Il problema nascosto nello storico
 
-Ho ricostruito il protocollo di comunicazione e sviluppato [un’app indipendente per Windows](https://github.com/danyblitz-bit/termometri-ble). Oltre a leggere i valori in tempo reale, impostare avvisi e consultare i grafici, ho recuperato **61.081 rilevazioni** dalla memoria dei tre dispositivi. Ho confrontato i valori esportati con quelli ricevuti e ripetuto l’importazione per verificare che lo storico rimanesse senza duplicati.
+I modelli provati restituiscono le misure in ordine, ma senza l’ora di ciascuna lettura. Se l’orologio del sensore cambia, anche un grafico apparentemente regolare può collocare un evento nel minuto sbagliato.
 
-### Raccontami cosa vorresti realizzare
+L’app osserva quando il sensore registra una nuova misura e confronta due letture complete della memoria. Conserva i riferimenti precedenti quando l’orologio cambia e indica quali orari restano **stimati**. Così chi legge il grafico sa fino a che punto può fidarsi della ricostruzione.
 
-Puoi partire da «Mi piacerebbe poter…». Se hai già fatto qualche tentativo, dimmi dove ti sei fermato.
+### Come abbiamo verificato il risultato
+
+Abbiamo provato l’app su tre dispositivi reali, dei modelli TP350S e TP351S. Nella prova di aggiornamento alla versione 2.3.0, tutte le **104.394 osservazioni** dell’archivio di riferimento erano ancora presenti. Abbiamo poi recuperato **1.000 nuovi campioni** senza conflitti.
+
+**[Esplora il progetto](https://github.com/danyblitz-bit/termometri-ble)** · [Prove e limiti](https://github.com/danyblitz-bit/termometri-ble/blob/main/VERIFICA_FUNZIONI.md) · [Download per Windows](https://github.com/danyblitz-bit/termometri-ble/releases/latest)
+
+## Cosa vorresti risolvere nella tua azienda?
+
+Forse una macchina ancora utile dipende da un vecchio programma. Oppure vorresti che le telecamere esistenti ti avvisassero se un cancello rimane aperto. Anche se la tua idea è diversa, raccontaci cosa succede oggi e cosa vorresti poter fare.
 
 **[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Danilo, fondatore di Odd Studios · Collaborazioni da remoto
 
 ---
 
-<details>
-<summary><strong>Progetti pubblici</strong> · Cinque strumenti open source</summary>
-
-| Progetto | A cosa serve |
-| --- | --- |
-| [Photo MetaClean](https://github.com/danyblitz-bit/photo-metaclean) | Rimuovere metadati da JPEG e PNG senza ricodificare l’immagine. |
-| [PDF MetaClean](https://github.com/danyblitz-bit/pdf-metaclean) | Controllare i metadati del documento e salvarne una copia ripulita. |
-| [SiteAuditor](https://github.com/danyblitz-bit/site-auditor) | Verificare la risposta di una pagina e i collegamenti interni ed esportare un rapporto. |
-| [Issue Gate](https://github.com/danyblitz-bit/issue-gate) | Creare moduli GitHub che chiedono come riprodurre un difetto. |
-| [DataScraper](https://github.com/danyblitz-bit/data-scraper) | Estrarre ed esportare dati da pagine web autorizzate con un’app per Windows. |
-
-</details>
-
-<details>
-<summary><strong>Infrastruttura tecnica</strong> · Installazione e aggiornamenti</summary>
-
-| Canale | Sistema | Pacchetti |
-| --- | --- | --- |
-| [Homebrew](https://github.com/danyblitz-bit/homebrew-tap) | macOS e Linux | Photo MetaClean, PDF MetaClean, SiteAuditor e Issue Gate |
-| [Scoop](https://github.com/danyblitz-bit/scoop-bucket) | Windows x64 | Photo MetaClean, PDF MetaClean e SiteAuditor |
-| [WinGet](https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/danyblitz-bit) | Windows x64 | Photo MetaClean, PDF MetaClean e SiteAuditor |
-
-Su Windows puoi vedere le versioni disponibili nel catalogo Microsoft con `winget search --id danyblitz-bit --source winget`. La [copia di lavoro del catalogo](https://github.com/danyblitz-bit/winget-pkgs) serve a proporre gli aggiornamenti. I nuovi pacchetti compaiono su WinGet dopo la verifica di Microsoft.
-
-</details>
+[Altri strumenti e canali di distribuzione](catalogue/README.md)

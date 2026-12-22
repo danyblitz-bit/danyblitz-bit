@@ -1,6 +1,6 @@
 ![Odd Studios — Custom software. Even for the hardware you already own.](assets/odd-studios-en.png)
 
-[Italiano](README.md) · [Tell me about your project](mailto:8odd.studios8@gmail.com)
+[Italiano](README.md) · [Tell us about your project](mailto:8odd.studios8@gmail.com)
 
 ## What would you like a program or device to do?
 
@@ -8,55 +8,36 @@ We believe that many things that seem impossible, too expensive or available onl
 
 Sometimes the solution already exists, but it costs too much. Sometimes only part of it exists. Other times we have to invent it.
 
-**We start with what you already have.** Show us how you work and what you want to achieve. We identify the biggest technical uncertainty and build a prototype to test it before you invest in the full project.
+We start with what you want to achieve and the tools you already use. We identify the hardest part and test it with a prototype before proposing a full project.
 
-### Three ideas we could put to the test
+## [Termometri BLE](https://github.com/danyblitz-bit/termometri-ble) · From phone to PC
 
-**“I want to know when a machine stops, even when I’m off site.”**<br>
-On a twenty-year-old machine, we could read an existing signal or add a sensor. The first test is whether we can tell an unexpected stop from a routine pause in the production cycle.
+Three Bluetooth thermometers still worked perfectly. The phone running the manufacturer’s app was unavailable, and there was no equivalent app for Windows. **How could we keep using the same devices from a PC without losing their history?**
 
-**“My cameras record everything. I just want to know if the gate stays open.”**<br>
-We could test computer vision on footage from your existing cameras. You decide how long the gate can stay open before you get an alert. Together we check what happens after dark and when a vehicle blocks the view.
+We reverse-engineered the sensors’ communication protocol and built an independent Windows application from scratch. It lets you read temperature and humidity, set alerts and view charts directly on a PC, even without a phone.
 
-**“I want the lights to follow the music, even when the band improvises.”**<br>
-We could analyse live audio and send cues to the lighting controller. In rehearsal, we would measure the delay and check how the lights respond when the band changes tempo.
+[![Termometri BLE on Windows with three connected sensors and 24 hours of temperature and humidity readings.](assets/termometri-ble.png)](https://github.com/danyblitz-bit/termometri-ble)
 
-### A real project · Changing platforms while keeping the equipment
+*Application screenshot with sample data.*
 
-Three Bluetooth sensors worked perfectly. I couldn’t use my phone at the time, and the manufacturer offered no Windows app. I needed the same features on my PC.
+### The hidden problem in the readings
 
-I reverse-engineered the communication protocol and built [an independent Windows app](https://github.com/danyblitz-bit/termometri-ble). Alongside live readings, alerts and charts, I recovered **61,081 readings** from the three devices’ memory. I compared the exported values with the data received and repeated the import to check for duplicates.
+The models we tested return measurements in order, without a timestamp for each reading. If a sensor’s clock changes, even a smooth-looking chart can put an event in the wrong minute.
 
-### Tell me what you would like to build
+The app observes when the sensor records a new measurement and compares two complete reads of its memory. It retains earlier timing references when the clock changes and labels timestamps that are still **estimates**. That gives the person reading the chart a way to judge how precise the timeline is.
 
-Start with “I wish I could…”. If you have tried something already, tell me where you got stuck.
+### How we tested it
+
+We used three physical devices across two models, the TP350S and TP351S. After a test upgrade to version 2.3.0, all **104,394 observations** in the reference archive were still present. We then retrieved **1,000 new samples** without conflicts.
+
+**[Explore the project](https://github.com/danyblitz-bit/termometri-ble)** · [Tests and limitations (Italian)](https://github.com/danyblitz-bit/termometri-ble/blob/main/VERIFICA_FUNZIONI.md) · [Windows download](https://github.com/danyblitz-bit/termometri-ble/releases/latest)
+
+## What would you like to solve in your business?
+
+Perhaps a machine you still rely on needs an old program to run. Or you want your existing cameras to alert you when a gate stays open. Whatever your idea, tell us how things work today and what you’d like to be able to do.
 
 **[8odd.studios8@gmail.com](mailto:8odd.studios8@gmail.com)** · Danilo, founder of Odd Studios · Available for remote projects
 
 ---
 
-<details>
-<summary><strong>Public projects</strong> · Five open-source tools</summary>
-
-| Project | Use |
-| --- | --- |
-| [Photo MetaClean](https://github.com/danyblitz-bit/photo-metaclean) | Remove selected JPEG and PNG metadata without re-encoding images. |
-| [PDF MetaClean](https://github.com/danyblitz-bit/pdf-metaclean) | Inspect document metadata and save a cleaned copy. |
-| [SiteAuditor](https://github.com/danyblitz-bit/site-auditor) | Check a page’s response and internal links and export a report. |
-| [Issue Gate](https://github.com/danyblitz-bit/issue-gate) | Create GitHub issue forms that ask for steps to reproduce a bug. |
-| [DataScraper](https://github.com/danyblitz-bit/data-scraper) | Extract and export data from authorised web pages with a Windows app. |
-
-</details>
-
-<details>
-<summary><strong>Technical infrastructure</strong> · Installation and updates</summary>
-
-| Channel | Platform | Packages |
-| --- | --- | --- |
-| [Homebrew](https://github.com/danyblitz-bit/homebrew-tap) | macOS and Linux | Photo MetaClean, PDF MetaClean, SiteAuditor and Issue Gate |
-| [Scoop](https://github.com/danyblitz-bit/scoop-bucket) | Windows x64 | Photo MetaClean, PDF MetaClean and SiteAuditor |
-| [WinGet](https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/danyblitz-bit) | Windows x64 | Photo MetaClean, PDF MetaClean and SiteAuditor |
-
-On Windows, run `winget search --id danyblitz-bit --source winget` to see which versions are available in the Microsoft catalogue. We use [our working copy of the catalogue](https://github.com/danyblitz-bit/winget-pkgs) to submit updates. New packages appear in WinGet after Microsoft reviews them.
-
-</details>
+[Other tools and distribution channels](catalogue/README.en.md)
